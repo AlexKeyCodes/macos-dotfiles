@@ -1,0 +1,83 @@
+# Font configuration
+# Linux Font: font-family = "MesloLGS NF"
+font-family = "MesloLGS Nerd Font Mono"
+font-size = 18
+
+# Theme/Colors
+theme = Catppuccin Mocha
+background = #1b1b26
+background-blur = true
+background-opacity = 0.96
+window-theme=auto
+
+# Window settings
+window-padding-x = 8
+window-padding-y = 8
+#window-decoration = none
+
+# Performance
+shell-integration = zsh
+shell-integration-features = cursor,sudo,title
+
+# Cursor
+cursor-style = block
+cursor-style-blink = true
+
+# Other useful settings
+confirm-close-surface = false
+copy-on-select = true
+
+# Split pane keybindings (vim motions)
+keybind = ctrl+shift+l=new_split:right
+keybind = ctrl+shift+j=new_split:down
+keybind = ctrl+shift+h=new_split:left
+keybind = ctrl+shift+k=new_split:up
+
+# Navigate between splits (vim motions)
+keybind = ctrl+h=goto_split:left
+keybind = ctrl+l=goto_split:right
+keybind = ctrl+j=goto_split:down
+keybind = ctrl+k=goto_split:up
+
+# Resize splits with Ctrl+alt + vim motions
+keybind = ctrl+alt+h=resize_split:left,15
+keybind = ctrl+alt+j=resize_split:down,15
+keybind = ctrl+alt+k=resize_split:up,15
+keybind = ctrl+alt+l=resize_split:right,15
+
+# Close current split
+keybind = ctrl+shift+w=close_surface
+
+# Fullscreen toggle
+keybind = ctrl+shift+f=toggle_fullscreen
+
+keybind = shift+enter=text:\n
+
+# Tab switching: free up cmd+number for macOS desktop switching
+keybind = super+1=unbind
+keybind = super+2=unbind
+keybind = super+3=unbind
+keybind = super+4=unbind
+keybind = super+5=unbind
+keybind = super+6=unbind
+keybind = super+7=unbind
+keybind = super+8=unbind
+keybind = super+9=unbind
+keybind = super+digit_1=unbind
+keybind = super+digit_2=unbind
+keybind = super+digit_3=unbind
+keybind = super+digit_4=unbind
+keybind = super+digit_5=unbind
+keybind = super+digit_6=unbind
+keybind = super+digit_7=unbind
+keybind = super+digit_8=unbind
+
+keybind = ctrl+1=goto_tab:1
+keybind = ctrl+2=goto_tab:2
+keybind = ctrl+3=goto_tab:3
+keybind = ctrl+4=goto_tab:4
+keybind = ctrl+5=goto_tab:5
+keybind = ctrl+6=goto_tab:6
+keybind = ctrl+7=goto_tab:7
+keybind = ctrl+8=goto_tab:8
+keybind = ctrl+9=last_tab
