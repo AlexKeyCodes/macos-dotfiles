@@ -11,6 +11,8 @@ Personal terminal configuration with Zsh, Starship, and Ghostty using Catppuccin
 - Search: fzf
 - File Management: yazi
 - Editor: [Neovim](https://neovim.io/) ([LazyVim](https://www.lazyvim.org/))
+- Window Management (macOS): [Rectangle](https://rectangleapp.com/)
+- Mouse (macOS): [LinearMouse](https://linearmouse.app/) — reverses scrolling for mice only, so the trackpad keeps natural scrolling
 
 ## Prerequisites
 
@@ -49,8 +51,8 @@ sudo pacman -S zsh starship ghostty neovim stow yazi ffmpeg 7zip jq poppler fd r
 # Fedora (No yazi yet...)
 sudo dnf install zsh starship ghostty neovim stow fzf
 
-# macOS
-brew install zsh starship ghostty neovim stow yazi ffmpeg sevenzip jq poppler fd ripgrep fzf zoxide resvg imagemagick 
+# macOS: run from the cloned dotfiles directory (installs everything in the Brewfile, including the Meslo Nerd Font)
+brew bundle
 ```
 
 ## Installation
@@ -62,7 +64,19 @@ stow -t ~ ghostty
 stow -t ~ zsh
 stow -t ~ starship
 stow -t ~ nvim
+stow -t ~ linearmouse  # macOS only
 ```
+
+**LinearMouse**: Leave *Natural scrolling* enabled in System Settings. LinearMouse reverses it for any connected mouse. Launch it once, grant Accessibility permission, and enable *Start at login*.
+
+**Rectangle**: Rectangle can't be symlinked because it renames its config file after importing it. Copy the config into place **before** launching Rectangle for the first time:
+
+```bash
+mkdir -p ~/Library/Application\ Support/Rectangle
+cp rectangle/RectangleConfig.json ~/Library/Application\ Support/Rectangle/
+```
+
+To update the saved config after changing settings, go to Rectangle → Settings → App Settings → **Export** and save over `rectangle/RectangleConfig.json`.
 
 ## ⚠️ Important
 
